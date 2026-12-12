@@ -1,0 +1,47 @@
+01. welcome.html — Welcome
+02. login.html — Sign in
+03. register.html — Create account
+04. recovery.html — Recover access
+05. verification.html — Verify account
+06. dashboard.html — Command dashboard
+07. notifications.html — Notifications
+08. marketplace.html — Marketplace
+09. requests.html — My requests
+10. create-request.html — Create request
+11. request-details.html — Request details
+12. compare-offers.html — Compare offers
+13. order-details.html — Order workspace
+14. services.html — Bridge Services
+15. provider-listings.html — My service listings
+16. provider-profile.html — Provider profile
+17. booking.html — Request a booking
+18. bookings.html — Booking management
+19. projects.html — Bridge Projects
+20. create-project.html — Create project
+21. project-workspace.html — Project workspace
+22. milestones.html — Project milestones
+23. tracker.html — Bridge Tracker
+24. tracking-details.html — Tracking details
+25. wallet.html — Bridge Wallet
+26. transactions.html — Transaction history
+27. transaction-details.html — Transaction details
+28. payouts.html — Payout requests
+29. statements.html — Wallet statements
+30. arena.html — Bridge Arena
+31. creators.html — Creator directory
+32. publish.html — Publish to Arena
+33. experience-details.html — Experience details
+34. my-experiences.html — My Arena
+35. intelligence.html — Bridge Intelligence
+36. demand-analytics.html — Demand analytics
+37. provider-performance.html — Provider performance
+38. business-reports.html — Business reports
+39. membership.html — Membership
+40. subscription.html — Manage subscription
+41. settings.html — Account settings
+42. admin.html — Admin command centre
+43. admin-users.html — Users and providers
+44. admin-operations.html — Operations oversight
+45. admin-moderation.html — Moderation and audit
+46. admin-settings.html — Platform configuration
+Workflow note: booking creation resolves provider/rate from a public listing; offers have submission and atomic acceptance workflows; Arena paid purchases create Pro-gated pending intents; tracking events are participant-checked; creator experiences can be published by their owner.
